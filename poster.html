@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>オヤココ — CHIBATECH PROTOTYPE · 2026.07.16</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="poster.css">
+</head>
+<body>
+
+<div class="poster">
+
+  <!-- ============ HEADER ============ -->
+  <header class="poster__header">
+    <div class="brand">
+      <span class="brand__logo">web3/AI</span>
+      <span class="brand__event">CHIBATECH PROTOTYPE · 2026.07.16</span>
+    </div>
+    <div class="brand__meta">千葉工業大学「総合科学特論 web3・AI概論」</div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="hero__badges">
+      <span class="tag tag--pink">A-1 プロダクト</span>
+      <span class="tag tag--outline">AI App · Web App · 家計管理</span>
+    </div>
+    <h1 class="hero__title">オヤココ</h1>
+    <p class="hero__tagline">
+      <span class="tagline__who">家計簿が苦手な人も、</span>
+      <span class="tagline__what">ゲーム感覚で出費を記録して</span>
+      <span class="tagline__how">楽しく節約できる</span>
+    </p>
+    <div class="hero__visual">
+      <!-- ★ UIスクリーンショットを figures/hero.png に配置してください -->
+      <img src="figures/hero.png" alt="オヤココ UIスクリーンショット"
+           style="width:100%;height:100%;object-fit:cover;border-radius:10px;"
+           onerror="this.style.display='none';this.parentElement.innerHTML+='<span class=\'ph\'>→ figures/hero.png を配置してください</span>'">
+    </div>
+  </section>
+
+  <!-- ============ 01 BUG / 02 SOLUTION ============ -->
+  <div class="two-col">
+    <section class="card card--bug">
+      <h2 class="section__title">
+        <span class="section__num">01</span>
+        <span class="section__name">バグ</span>
+        <span class="section__sub">実際に困ったこと</span>
+        <span class="badge badge--must">必須</span>
+      </h2>
+      <p class="quote quote--bug">
+        「雑貨店でまた同じ商品を買おうとした瞬間、"また無駄遣いしてしまう"と気づいた——自分の消費パターンが把握できていない」
+      </p>
+      <ul class="bullet-list">
+        <li>家計管理が苦手で支出の流れが見えていない人</li>
+        <li>既存アプリは記録が面倒で続かない。オヤココは購買履歴から類似品を提示し、その場で気づかせる</li>
+      </ul>
+    </section>
+
+    <section class="card card--solution">
+      <h2 class="section__title">
+        <span class="section__num">02</span>
+        <span class="section__name">解決策（プロダクト）</span>
+        <span class="section__sub">選んだ形</span>
+        <span class="badge badge--must">必須</span>
+      </h2>
+      <p class="quote quote--solution">
+        過去の購買履歴から今買おうとしているものの類似品を提示し、出費と消費パターンを可視化。気づきが節制・親孝行につながる。
+      </p>
+      <div class="how__visual">
+        <img src="figures/hero.png" alt="UIスクリーンショット"
+             style="width:100%;height:100%;object-fit:cover;border-radius:8px;"
+             onerror="this.style.display='none';this.parentElement.innerHTML='<span class=\'ph\'>UI/UXスクショ（figures/hero.png）</span>'">
+      </div>
+    </section>
+  </div>
+
+  <!-- ============ 03 TRACTION (★最重要) ============ -->
+  <section class="traction">
+    <h2 class="section__title traction__title">
+      <span class="section__num">03</span>
+      <span class="section__name">検証実績</span>
+      <span class="section__sub">試して確かめた</span>
+      <span class="badge badge--must">必須</span>
+    </h2>
+
+    <div class="traction__grid">
+      <div class="metric">
+        <span class="metric__num">4<span style="font-size:14pt">人</span></span>
+        <span class="metric__label">使ってくれた人 ※要確認</span>
+      </div>
+      <div class="metric">
+        <span class="metric__num">7<span style="font-size:14pt">回</span></span>
+        <span class="metric__label">試した回数 ※要確認</span>
+      </div>
+      <div class="metric">
+        <span class="metric__num" style="font-size:13pt;line-height:1.2;">Gemini<br>+Claude</span>
+        <span class="metric__label">AI構成（無料枠）</span>
+      </div>
+      <div class="metric">
+        <span class="metric__num">¥0</span>
+        <span class="metric__label">ツール費用</span>
+      </div>
+    </div>
+
+    <div class="traction__body">
+      <div class="ba-compare">
+        <div class="ba-side ba-side--before">
+          <span class="ba__label">Before</span>
+          <span class="ba__figure">消費パターン<br>把握できず</span>
+        </div>
+        <div class="ba-arrow">→</div>
+        <div class="ba-side ba-side--after">
+          <span class="ba__label">After</span>
+          <span class="ba__figure">パターンが<br>一目で分かる</span>
+        </div>
+      </div>
+      <blockquote class="user-voice">
+        「ゲーム感覚で使いやすい。消費の可視化によってパターンがわかりやすい」
+        <cite>— Sさん（同研究室）</cite>
+      </blockquote>
+    </div>
+
+  </section>
+
+  <!-- ============ 04 TECH / 05 LEARNED ============ -->
+  <div class="two-col">
+    <section class="card card--tech">
+      <h2 class="section__title">
+        <span class="section__num">04</span>
+        <span class="section__name">技術構成</span>
+        <span class="section__sub">賢さは借りて、力仕事は自分で</span>
+        <span class="badge badge--rec">推奨</span>
+      </h2>
+      <div class="tech__arch">
+        <img src="figures/arch.png" alt="技術アーキテクチャ図"
+             style="width:100%;height:100%;object-fit:contain;"
+             onerror="this.style.display='none';this.parentElement.innerHTML='<span class=\'ph\'>figures/arch.png を配置してください</span>'">
+      </div>
+      <ul class="tech__stack">
+        <li><code>Claude</code>会話応答・節約アドバイス生成（賢さ借用）</li>
+        <li><code>Gemini</code>決済通知の検知・パターン分析（賢さ借用）</li>
+        <li><code>Vercel</code>Webアプリのデプロイ・公開（無料枠）</li>
+      </ul>
+    </section>
+
+    <section class="card card--learned">
+      <h2 class="section__title">
+        <span class="section__num">05</span>
+        <span class="section__name">失敗と学び</span>
+        <span class="section__sub">失敗は学びのたね</span>
+        <span class="badge badge--must">必須</span>
+      </h2>
+      <div class="learned__block learned__block--failed">
+        <span class="learned__label learned__label--failed">✗ 通用しなかった</span>
+        <p>普通の記録ツールとして使ってもらったら「ツールなしでも管理できる」と感じさせてしまった</p>
+      </div>
+      <div class="learned__block learned__block--won">
+        <span class="learned__label learned__label--won">✓ 分かったこと</span>
+        <p>デザインをゲーム風に変えたら目標の達成難易度が一目で分かり、継続意欲が生まれると分かった</p>
+      </div>
+    </section>
+  </div>
+
+  <!-- ============ 06 NEXT ============ -->
+  <section class="next">
+    <h2 class="section__title next__title">
+      <span class="section__num">06</span>
+      <span class="section__name">次の一手（方向転換案）</span>
+      <span class="section__sub">もっとよくしていく</span>
+      <span class="badge badge--rec-strong">強く推奨</span>
+    </h2>
+    <p class="next__body">
+      シミュレーションに留まっているクレジットカード決済履歴を実際に参照するバージョンを開発し、リアルタイムで「また同じもの買い」を防止できる仕組みへ進化させる。
+    </p>
+  </section>
+
+  <!-- ============ FOOTER (★ 顔写真 + QR 必須) ============ -->
+  <footer class="poster__footer">
+    <div class="team">
+      <div class="team__photo">
+        <!-- ★ プロフィール画像を figures/icon.png に配置してください -->
+        <img src="figures/icon.png" alt="木村直希"
+             style="width:100%;height:100%;object-fit:cover;"
+             onerror="this.style.display='none';this.parentElement.innerHTML='<span style=\'font-size:7pt;color:#86868b;\'>figures/<br>icon.png</span>'">
+      </div>
+      <div class="team__info">
+        <div class="team__name-row">
+          <div class="team__name">木村 直希</div>
+          <span class="badge badge--must badge--small">必須</span>
+        </div>
+        <div class="team__affiliation">千葉工業大学 工学研究科 電気電子工学専攻 修士2年</div>
+        <div class="team__contact">Discord: kimu_4056</div>
+        <div class="team__pitch">
+          <span class="pitch__label">話したいこと</span>
+          AIをどのような形で開発に活用しているか、ぜひ聞かせてください
+        </div>
+      </div>
+    </div>
+    <div class="qrs">
+      <div class="qr">
+        <div class="qr__code" style="padding:2px;">
+          <img src="https://api.qrserver.com/v1/create-qr-code/?size=168x168&data=https%3A%2F%2Foyakoko-vpc-v6.vercel.app%2F&bgcolor=ffffff&color=1d1d1f&margin=4"
+               alt="プロダクトQR" style="width:100%;height:100%;display:block;border-radius:5px;">
+        </div>
+        <span class="qr__label">プロダクト</span>
+      </div>
+      <div class="qr">
+        <div class="qr__code" style="padding:2px;">
+          <img src="https://api.qrserver.com/v1/create-qr-code/?size=168x168&data=Discord%3A%20kimu_4056&bgcolor=ffffff&color=1d1d1f&margin=4"
+               alt="連絡先QR" style="width:100%;height:100%;display:block;border-radius:5px;">
+        </div>
+        <span class="qr__label">連絡先（Discord）</span>
+      </div>
+    </div>
+  </footer>
+
+</div>
+
+</body>
+</html>
